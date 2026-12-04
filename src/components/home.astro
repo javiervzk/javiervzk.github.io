@@ -2,6 +2,7 @@
 import LetterGlitch from "../React/LetterGlitch.tsx";
 import LogoWall from "../components/logoWall.astro";
 import SkillsList from "../React/SkillsList.tsx";
+import miFoto from '../images/foto_tamaño_cv.jpg';
 ---
 
 <section class="text-[var(--white)] mt-12 md:mt-0" id="home">
@@ -24,11 +25,11 @@ import SkillsList from "../React/SkillsList.tsx";
             Explore my projects, skills, and contact information.        </p>
       </div>
       <div class="flex justify-center lg:justify-end shrink-0">
-        <img
-          src="/images/foto_tamaño_cv.jpg"
-          alt="Javier Vizcaíno Olivares"
-          class="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-full border-2 border-[var(--white-icon)] shadow-xl"
-        />
+      <img
+        src={miFoto}
+        alt="Javier Vizcaíno Olivares"
+        class="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 object-cover rounded-full border-2 border-[var(--white-icon)] shadow-xl"
+      />
       </div>
       <div class="flex justify-start gap-2 pt-3 md:pt-6">
         <a
